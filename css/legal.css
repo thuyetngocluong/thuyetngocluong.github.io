@@ -101,6 +101,10 @@ a:hover { text-decoration: underline; }
 .doc ul { padding-left: 22px; }
 .doc li { margin: 6px 0; }
 .doc .lead { font-size: 17px; color: var(--ink); margin-top: 0; }
+.doc .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0; }
+.doc table { border-collapse: collapse; width: 100%; min-width: 520px; }
+.doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; font-size: 14.5px; line-height: 1.5; }
+.doc th { background: var(--primary-soft); color: var(--ink); }
 .doc .note { background: var(--note); border-radius: 14px; padding: 14px 18px; margin: 16px 0; }
 .doc .note p { margin: 0; color: var(--ink); }
 .lang-title { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--sub); margin: 0 0 12px; }
